@@ -1,0 +1,1 @@
+Next.js frontend for SiteFit. Run: npm install && npm run dev (in frontend folder)
